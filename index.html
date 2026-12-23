@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>🎬 Movie Explorer</h1>
+      <p>Discover your favorite movies</p>
+    </header>
+
+    <section class="search-section">
+      <input type="text" id="searchInput" placeholder="Search movies..." />
+
+      <select id="genreFilter">
+        <option value="All">All Genres</option>
+        <option value="Action">Action</option>
+        <option value="Drama">Drama</option>
+        <option value="Sci-Fi">Sci-Fi</option>
+        <option value="Animation">Animation</option>
+      </select>
+    </section>
+
+    <main class="movie-container" id="movieContainer"></main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
